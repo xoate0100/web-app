@@ -50,7 +50,7 @@
     "@ngbracket/ngx-layout": "^22.0.0",
     "@ngx-translate/core": "^18.0.0",
     "chart.js": "^4.5.1",
-    "ckeditor5": "^47.7.2",
+    "ckeditor5": "^47.7.7",
     "lodash": "^4.17.21",
     "rxjs": "^7.8.2",
     "tslib": "^2.8.1",
